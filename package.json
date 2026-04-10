@@ -1,0 +1,12 @@
+{
+  "name": "opencode-plugin-metrics-speed",
+  "version": "0.1.0",
+  "description": "OpenCode plugin that logs LLM response speed metrics (TTFB, TPS) to JSONL",
+  "exports": {
+    "./server": "./src/index.ts"
+  },
+  "peerDependencies": {
+    "@opencode-ai/plugin": ">=1.3.0",
+    "@opencode-ai/sdk": ">=0.1.0"
+  }
+}
